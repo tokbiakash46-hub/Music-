@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Top 100 Favorite Songs</title>
+    <style>
+        /* Basic Reset and Theme */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #121212;
+            color: #ffffff;
+            padding: 20px;
+        }
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(135deg, #1db954, #191414);
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        header p {
+            color: #b3b3b3;
+            font-size: 1.1rem;
+        }
+
+        /* Main Layout */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Featured Player Section */
+        .featured-player {
+            margin-bottom: 40px;
+            text-align: center;
+        }
+        .featured-player h2 {
+            margin-bottom: 20px;
+            color: #1db954;
+        }
+
+        /* Song List Grid */
+        .song-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .song-card {
+            background-color: #181818;
+            padding: 15px;
+            border-radius: 8px;
+            transition: background-color 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .song-card:hover {
+            background-color: #282828;
+        }
+        .song-number {
+            color: #1db954;
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin-bottom: 5px;
+        }
+        .song-title {
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin-bottom: 5px;
+        }
+        .song-artist {
+            color: #b3b3b3;
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+        }
+        
+        /* Play Button Style */
+        .play-btn {
+            display: inline-block;
+            background-color: #1db954;
+            color: white;
+            text-align: center;
+            padding: 8px 15px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.85rem;
+            transition: transform 0.2s;
+        }
+        .play-btn:hover {
+            transform: scale(1.05);
+            background-color: #1ed760;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>My Ultimate Top 100 Playlist</h1>
+            <p>Welcome! Here is a curated collection of my absolute favorite tracks. Hit play and enjoy the vibes.</p>
+        </header>
+
+        <section class="featured-player">
+            <h2>Stream the Full Playlist</h2>
+            <iframe style="border-radius:12px" src="https://open.spotify.com/embed/playlist/37i9dQZF1DXcBWIGoNa3XF?utm_source=generator" width="100%" height="380" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </section>
+
+        <section>
+            <h2 style="margin-bottom: 20px;">The Tracklist</h2>
+            <div class="song-grid">
+                
+                <div class="song-card">
+                    <div>
+                        <div class="song-number">#1</div>
+                        <div class="song-title">Song Name One</div>
+                        <div class="song-artist">Artist Name</div>
+                    </div>
+                    <a href="https://open.spotify.com/track/YOUR_TRACK_ID" target="_blank" class="play-btn">Listen on Spotify</a>
+                </div>
+
+                <div class="song-card">
+                    <div>
+                        <div class="song-number">#2</div>
+                        <div class="song-title">Song Name Two</div>
+                        <div class="song-artist">Artist Name</div>
+                    </div>
+                    <a href="#" target="_blank" class="play-btn">Listen on Spotify</a>
+                </div>
+
+                <div class="song-card">
+                    <div>
+                        <div class="song-number">#3</div>
+                        <div class="song-title">Song Name Three</div>
+                        <div class="song-artist">Artist Name</div>
+                    </div>
+                    <a href="#" target="_blank" class="play-btn">Listen on Spotify</a>
+                </div>
+
+                </div>
+        </section>
+    </div>
+
+</body>
+</html>
